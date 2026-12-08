@@ -55,6 +55,8 @@ Upload a leaf photo, get the disease. One CNN per crop, plus a crop-check model 
 #### 🎲 [Dream Synthetic Data Generator](https://github.com/Samarth919/Dream-Synthetic-Data-Generator)
 Generate synthetic tabular datasets in the browser: choose a distribution per feature, set a target and download CSV or JSON.
 
+[![Live demo](https://img.shields.io/badge/%F0%9F%8C%90_Live_demo-Open_app-F4B942?style=flat-square)](https://dream-synthetic-data-generator.vercel.app)
+
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 </td>
