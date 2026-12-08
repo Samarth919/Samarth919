@@ -6,10 +6,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Samarth919&label=Profile%20views&color=4FD1C5&style=flat-square" alt="Profile views" />
-</p>
-
 ---
 
 ### 👨‍💻 About me
