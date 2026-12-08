@@ -1,14 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Samarth%20C%20Dinesh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20%E2%80%A2%20Full-Stack%20Development&descAlignY=56&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A4E,50:1E5A8A,100:5DADE2&height=200&section=header&text=Samarth%20C%20Dinesh&fontSize=44&fontColor=F4B942&animation=fadeIn&fontAlignY=36&desc=%F0%9F%91%92%20Machine%20Learning%20%E2%80%A2%20Full-Stack%20Development%20%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F&descAlignY=56&descSize=16" width="100%" />
 
 <p align="center">
   <a href="https://github.com/Samarth919">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4FD1C5&center=true&vCenter=true&width=650&lines=I+train+models+and+ship+them+as+real+apps+%F0%9F%9A%80;CNNs+%E2%80%A2+Reinforcement+Learning+%E2%80%A2+LLM+apps;FastAPI+%2B+React+%2B+Next.js;Always+building+something+new+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F4B942&center=true&vCenter=true&width=650&lines=Setting+sail+on+the+Grand+Line+of+ML+%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F;I+train+models+and+ship+them+as+real+apps+%F0%9F%9A%80;CNNs+%E2%80%A2+Reinforcement+Learning+%E2%80%A2+LLM+apps;FastAPI+%2B+React+%2B+Next.js;Gonna+be+King+of+the+Models!+%F0%9F%91%92" alt="Typing SVG" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About me
+### 🏴‍☠️ About the captain
 
 - 🧠 I build **machine learning projects end to end**: training the model, wrapping it in an API and putting a real frontend on it
 - 🌱 Interested in **computer vision**, **reinforcement learning** and **LLM-powered apps**
@@ -16,7 +16,7 @@
 
 ---
 
-### 🛠️ Tech stack
+### ⚓ Crew & tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,html,css,tensorflow,pytorch,sklearn,opencv&perline=8" />
@@ -36,7 +36,7 @@
 
 ---
 
-### 🚀 Featured projects
+### 🗺️ Adventures so far
 
 <table>
 <tr>
@@ -99,6 +99,6 @@ Income prediction with Random Forest, XGBoost and stacking, explained with SHAP 
 
 ---
 
-<p align="center"><i>⭐ Thanks for stopping by! Feel free to explore my repos.</i></p>
+<p align="center"><i>👒 Thanks for boarding the ship! Explore the repos and leave a ⭐ if you like what you find.</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5DADE2,50:1E5A8A,100:1B2A4E&height=120&section=footer" width="100%" />
