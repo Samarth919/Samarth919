@@ -8,7 +8,7 @@
 
 ---
 
-### 🏴‍☠️ About the captain
+### 👨‍💻 About me
 
 - 🧠 I build **machine learning projects end to end**: training the model, wrapping it in an API and putting a real frontend on it
 - 🌱 Interested in **computer vision**, **reinforcement learning** and **LLM-powered apps**
@@ -16,7 +16,7 @@
 
 ---
 
-### ⚓ Crew & tools
+### 🛠️ Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,html,css,tensorflow,pytorch,sklearn,opencv&perline=8" />
@@ -36,7 +36,7 @@
 
 ---
 
-### 🗺️ Adventures so far
+### 🚀 Featured projects
 
 <table>
 <tr>
